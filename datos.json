@@ -4,109 +4,109 @@
    "sede": "Unicentro",
    "meta_pct": 100,
    "avance": 42.48,
-   "al_dia": -15.59,
+   "al_dia": -18.81,
    "faltante_mensual": 57.52,
-   "proyeccion": 73.15,
-   "pendiente": 132841.13,
+   "proyeccion": 69.3,
+   "pendiente": 160332.47,
    "venta": 362003.02,
-   "diario": 37709.89,
-   "dias": 18
+   "diario": 40852.38,
+   "dias": 19
   },
   {
    "sede": "Peri-Roosevelt",
    "meta_pct": 100,
    "avance": 56.68,
-   "al_dia": -1.38,
+   "al_dia": -4.61,
    "faltante_mensual": 43.32,
-   "proyeccion": 97.62,
-   "pendiente": 10242.98,
+   "proyeccion": 92.48,
+   "pendiente": 34128.81,
    "venta": 419702,
-   "diario": 24673.75,
-   "dias": 18
+   "diario": 26729.9,
+   "dias": 19
   },
   {
    "sede": "Pacific Center",
    "meta_pct": 100,
    "avance": 54.55,
-   "al_dia": -3.51,
+   "al_dia": -6.74,
    "faltante_mensual": 45.45,
-   "proyeccion": 93.95,
-   "pendiente": 20843.57,
+   "proyeccion": 89.01,
+   "pendiente": 39995.26,
    "venta": 323886.87,
-   "diario": 20755.04,
-   "dias": 18
+   "diario": 22484.63,
+   "dias": 19
   },
   {
    "sede": "Real del Parque",
    "meta_pct": 100,
    "avance": 40.97,
-   "al_dia": -17.09,
+   "al_dia": -20.32,
    "faltante_mensual": 59.03,
-   "proyeccion": 70.57,
-   "pendiente": 66309.97,
+   "proyeccion": 66.85,
+   "pendiente": 78825.81,
    "venta": 158975,
-   "diario": 17616.6,
-   "dias": 18
+   "diario": 19084.65,
+   "dias": 19
   },
   {
    "sede": "Portales",
    "meta_pct": 100,
    "avance": 57.65,
-   "al_dia": -0.41,
+   "al_dia": -3.64,
    "faltante_mensual": 42.35,
-   "proyeccion": 99.29,
-   "pendiente": 2491.79,
+   "proyeccion": 94.06,
+   "pendiente": 21943.18,
    "venta": 347633.25,
-   "diario": 19643.07,
-   "dias": 18
+   "diario": 21279.99,
+   "dias": 19
   },
   {
    "sede": "Américas",
    "meta_pct": 100,
    "avance": 40.74,
-   "al_dia": -17.32,
+   "al_dia": -20.55,
    "faltante_mensual": 59.26,
-   "proyeccion": 70.17,
-   "pendiente": 67581.83,
+   "proyeccion": 66.48,
+   "pendiente": 80168.32,
    "venta": 158975,
-   "diario": 17785.09,
-   "dias": 18
+   "diario": 19267.18,
+   "dias": 19
   },
   {
    "sede": "Eskala",
    "meta_pct": 100,
-   "avance": 58.42,
-   "al_dia": 0.36,
-   "faltante_mensual": 41.58,
-   "proyeccion": 100.61,
-   "pendiente": 0,
-   "venta": 165244.5,
-   "diario": 9047.21,
-   "dias": 18
+   "avance": 59.29,
+   "al_dia": -2.0,
+   "faltante_mensual": 40.71,
+   "proyeccion": 96.74,
+   "pendiente": 5650.23,
+   "venta": 167714.5,
+   "diario": 9595.31,
+   "dias": 19
   },
   {
    "sede": "Santa Clara",
    "meta_pct": 100,
    "avance": 43.08,
-   "al_dia": -14.98,
+   "al_dia": -18.21,
    "faltante_mensual": 56.92,
-   "proyeccion": 74.2,
-   "pendiente": 49437.89,
+   "proyeccion": 70.29,
+   "pendiente": 60083.05,
    "venta": 142175.01,
-   "diario": 14448.08,
-   "dias": 18
+   "diario": 15652.08,
+   "dias": 19
   }
  ],
  "corte": [
   {
-   "fecha": "2026-12-18",
-   "dias_transcurridos": 18,
+   "fecha": "2026-12-19",
+   "dias_transcurridos": 19,
    "dias_mes": 31,
-   "esperado": 58.06
+   "esperado": 61.29
   }
  ],
- "fecha": "18 de diciembre de 2026",
- "actualizado": "18 de diciembre de 2026 (datos de la Hoja1 del archivo de ventas)",
+ "fecha": "19 de diciembre de 2026",
+ "actualizado": "19 de diciembre de 2026 (datos de la Hoja1 del archivo de ventas)",
  "pn": [
   {
    "sede": "Unicentro",
