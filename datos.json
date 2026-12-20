@@ -19,7 +19,7 @@
    "al_dia": 1.54,
    "faltante_mensual": 33.94,
    "proyeccion": 102.39,
-   "pendiente": 0,
+   "pendiente": -11395.35,
    "venta": 489112,
    "diario": 22849.89,
    "dias": 20
@@ -55,7 +55,7 @@
    "al_dia": 1.13,
    "faltante_mensual": 34.35,
    "proyeccion": 101.75,
-   "pendiente": 0,
+   "pendiente": -6818.42,
    "venta": 395846.25,
    "diario": 18831.53,
    "dias": 20
@@ -79,7 +79,7 @@
    "al_dia": 0.68,
    "faltante_mensual": 34.8,
    "proyeccion": 101.06,
-   "pendiente": 0,
+   "pendiente": -1935.31,
    "venta": 184424.5,
    "diario": 8948.52,
    "dias": 20
