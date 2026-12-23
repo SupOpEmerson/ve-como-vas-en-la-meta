@@ -263,9 +263,9 @@ function pintar(D){
   $('#app').innerHTML=`<div class="ey">Datos al ${esc(D.fecha)} · actualizado ${esc(D.actualizado)} · se revisa solo cada 2 min</div><h1>Avance de meta por clínica · Unident</h1>
   <div class="cols"><div class="card"><h2>Posiciones por avance de venta</h2><p class="sub">% de la meta mensual vendido. Azul marino: proyección al cierre.</p>${rank}</div>
   <div class="card"><h2>Monto atrasado</h2><p class="sub">Lo que cada sede debe vender para alcanzar lo esperado a hoy.</p><div class="semw">${sem}<div class="rules"><div><b style="background:#d93636"></b>Crítico: atraso de 12 % o más de su meta (${cnt.c})</div><div><b style="background:#f2c200"></b>En riesgo: de 6 % a 11,99 % (${cnt.m})</div><div><b style="background:#2fa65a"></b>Alcanzable: menos de 6 % (${cnt.e})</div></div></div>${mrows}</div></div>
-  <div style="height:16px"></div>${vdHtml}<div class="card" id="pn"></div>`;
+  <div style="height:16px"></div>${vdHtml}`;
   requestAnimationFrame(()=>setTimeout(()=>{document.querySelectorAll('.fl[data-w]').forEach(e=>e.style.width=e.dataset.w+'%');document.querySelectorAll('.ndl').forEach(n=>n.style.transform=`rotate(${1.8*n.dataset.p}deg)`);},60));
-  pacientes(D);
+  
 }
 
 /* ---------- pacientes nuevos ---------- */
